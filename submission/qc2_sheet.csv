@@ -1,0 +1,67 @@
+label_id,clip,frame,track_id,label,qc_code,severity,rule_id,ambiguous_pending,note
+QC2-T001-001,c07,0,0,traffic_light,,,,no,"nhãn đúng, không phát hiện lỗi"
+QC2-T001-002,c07,1,1,traffic_light,,,,no,"nhãn đúng, không phát hiện lỗi"
+QC2-T001-003,c07,4,4,traffic_sign,,,,no,"nhãn đúng, không phát hiện lỗi"
+QC2-T001-004,c07,1,5,traffic_sign,,,,no,"nhãn đúng, không phát hiện lỗi"
+QC2-T001-005,c07,7,5,traffic_sign,,,,no,"nhãn đúng, không phát hiện lỗi"
+QC2-T001-006,c07,3,6,crosswalk,QCV-23,nhẹ,R-T001-2,no,ranh giới polygon/polyline nhảy > 10 px giữa hai frame liền kề
+QC2-T001-007,c07,1,7,lane,,,,no,"nhãn đúng, không phát hiện lỗi"
+QC2-T001-008,c07,2,8,drivable,,,,no,"nhãn đúng, không phát hiện lỗi"
+QC2-T001-009,c07,8,8,drivable,,,,no,"nhãn đúng, không phát hiện lỗi"
+QC2-T001-010,c07,14,8,drivable,,,,no,"nhãn đúng, không phát hiện lỗi"
+QC2-T001-011,c07,19,8,drivable,QCV-23,nhẹ,R-T001-2,no,ranh giới polygon/polyline nhảy > 10 px giữa hai frame liền kề
+QC2-T001-012,c07,5,9,traffic_light,,,,no,"nhãn đúng, không phát hiện lỗi"
+QC2-T001-013,c07,1,0,traffic_light,,,,no,"nhãn đúng, không phát hiện lỗi"
+QC2-T001-014,c09,0,0,lane,,,,no,"nhãn đúng, không phát hiện lỗi"
+QC2-T001-015,c09,5,0,lane,,,,no,"nhãn đúng, không phát hiện lỗi"
+QC2-T001-016,c09,11,0,lane,,,,no,"nhãn đúng, không phát hiện lỗi"
+QC2-T001-017,c09,16,0,lane,,,,no,"nhãn đúng, không phát hiện lỗi"
+QC2-T001-018,c09,1,1,drivable,,,,no,"nhãn đúng, không phát hiện lỗi"
+QC2-T001-019,c09,7,1,drivable,,,,no,"nhãn đúng, không phát hiện lỗi"
+QC2-T001-020,c09,12,1,drivable,,,,no,"nhãn đúng, không phát hiện lỗi"
+QC2-T001-021,c09,18,1,drivable,,,,no,"nhãn đúng, không phát hiện lỗi"
+QC2-T001-022,c09,3,2,traffic_sign,,,,no,"nhãn đúng, không phát hiện lỗi"
+QC2-T001-023,c09,8,2,traffic_sign,,,,no,"nhãn đúng, không phát hiện lỗi"
+QC2-T001-024,c09,14,2,traffic_sign,,,,no,"nhãn đúng, không phát hiện lỗi"
+QC2-T001-025,c09,19,2,traffic_sign,,,,no,"nhãn đúng, không phát hiện lỗi"
+QC2-T001-026,c01,0,0,drivable,,,,no,"nhãn đúng, không phát hiện lỗi"
+QC2-T001-027,c01,2,0,drivable,,,,no,"nhãn đúng, không phát hiện lỗi"
+QC2-T001-028,c01,4,0,drivable,QCV-23,nhẹ,R-T001-2,no,ranh giới polygon/polyline nhảy > 10 px giữa hai frame liền kề
+QC2-T001-029,c01,6,0,drivable,QCV-23,nhẹ,R-T001-2,no,ranh giới polygon/polyline nhảy > 10 px giữa hai frame liền kề
+QC2-T001-030,c01,8,0,drivable,QCV-23,nhẹ,R-T001-2,no,ranh giới polygon/polyline nhảy > 10 px giữa hai frame liền kề
+QC2-T001-031,c01,10,0,drivable,,,,no,"nhãn đúng, không phát hiện lỗi"
+QC2-T001-032,c01,12,0,drivable,QCV-23,nhẹ,R-T001-2,no,ranh giới polygon/polyline nhảy > 10 px giữa hai frame liền kề
+QC2-T001-033,c01,15,0,drivable,,,,no,"nhãn đúng, không phát hiện lỗi"
+QC2-T001-034,c01,17,0,drivable,QCV-23,nhẹ,R-T001-2,no,ranh giới polygon/polyline nhảy > 10 px giữa hai frame liền kề
+QC2-T001-035,c01,19,0,drivable,QCV-23,nhẹ,R-T001-2,no,ranh giới polygon/polyline nhảy > 10 px giữa hai frame liền kề
+QC2-T001-036,c01,1,1,drivable,QCV-23,nhẹ,R-T001-2,no,ranh giới polygon/polyline nhảy > 10 px giữa hai frame liền kề
+QC2-T001-037,c01,3,1,drivable,,,,no,"nhãn đúng, không phát hiện lỗi"
+QC2-T001-038,c01,5,1,drivable,QCV-23,nhẹ,R-T001-2,no,ranh giới polygon/polyline nhảy > 10 px giữa hai frame liền kề
+QC2-T001-039,c01,7,1,drivable,QCV-23,nhẹ,R-T001-2,no,ranh giới polygon/polyline nhảy > 10 px giữa hai frame liền kề
+QC2-T001-040,c02,0,0,drivable,,,,no,"nhãn đúng, không phát hiện lỗi"
+QC2-T001-041,c02,2,0,drivable,,,,no,"nhãn đúng, không phát hiện lỗi"
+QC2-T001-042,c02,3,0,drivable,,,,no,"nhãn đúng, không phát hiện lỗi"
+QC2-T001-043,c02,5,0,drivable,,,,no,"nhãn đúng, không phát hiện lỗi"
+QC2-T001-044,c02,7,0,drivable,,,,no,"nhãn đúng, không phát hiện lỗi"
+QC2-T001-045,c02,9,0,drivable,QCV-23,nhẹ,R-T001-2,no,ranh giới polygon/polyline nhảy > 10 px giữa hai frame liền kề
+QC2-T001-046,c02,10,0,drivable,,,,no,"nhãn đúng, không phát hiện lỗi"
+QC2-T001-047,c02,12,0,drivable,QCV-23,nhẹ,R-T001-2,no,ranh giới polygon/polyline nhảy > 10 px giữa hai frame liền kề
+QC2-T001-048,c02,14,0,drivable,QCV-23,nhẹ,R-T001-2,no,ranh giới polygon/polyline nhảy > 10 px giữa hai frame liền kề
+QC2-T001-049,c02,16,0,drivable,,,,no,"nhãn đúng, không phát hiện lỗi"
+QC2-T001-050,c02,17,0,drivable,QCV-23,nhẹ,R-T001-2,no,ranh giới polygon/polyline nhảy > 10 px giữa hai frame liền kề
+QC2-T001-051,c02,19,0,drivable,QCV-23,nhẹ,R-T001-2,no,ranh giới polygon/polyline nhảy > 10 px giữa hai frame liền kề
+QC2-T001-052,c05,0,0,drivable,,,,no,"nhãn đúng, không phát hiện lỗi"
+QC2-T001-053,c05,2,0,drivable,,,,no,"nhãn đúng, không phát hiện lỗi"
+QC2-T001-054,c05,3,0,drivable,,,,no,"nhãn đúng, không phát hiện lỗi"
+QC2-T001-055,c05,5,0,drivable,QCV-23,nhẹ,R-T001-2,no,ranh giới polygon/polyline nhảy > 10 px giữa hai frame liền kề
+QC2-T001-056,c05,7,0,drivable,,,,no,"nhãn đúng, không phát hiện lỗi"
+QC2-T001-057,c05,9,0,drivable,QCV-23,nhẹ,R-T001-2,no,ranh giới polygon/polyline nhảy > 10 px giữa hai frame liền kề
+QC2-T001-058,c05,10,0,drivable,QCV-23,nhẹ,R-T001-2,no,ranh giới polygon/polyline nhảy > 10 px giữa hai frame liền kề
+QC2-T001-059,c05,12,0,drivable,QCV-23,nhẹ,R-T001-2,no,ranh giới polygon/polyline nhảy > 10 px giữa hai frame liền kề
+QC2-T001-060,c05,14,0,drivable,QCV-23,nhẹ,R-T001-2,no,ranh giới polygon/polyline nhảy > 10 px giữa hai frame liền kề
+QC2-T001-061,c05,16,0,drivable,QCV-23,nhẹ,R-T001-2,no,ranh giới polygon/polyline nhảy > 10 px giữa hai frame liền kề
+QC2-T001-062,c05,17,0,drivable,QCV-23,nhẹ,R-T001-2,no,ranh giới polygon/polyline nhảy > 10 px giữa hai frame liền kề
+QC2-T001-063,c05,19,0,drivable,QCV-23,nhẹ,R-T001-2,no,ranh giới polygon/polyline nhảy > 10 px giữa hai frame liền kề
+QC2-T001-064,c07,0,3,traffic_light,QCV-24,chính,R-T001-5,no,"track chỉ có 1 frame: nhãn rác, đã xoá khỏi bản xuất v1"
+QC2-T001-065,c07,0,2,traffic_light,QCV-24,chính,R-T001-5,no,"track chỉ có 2 frame (< 3): nhãn rác, đã xoá khỏi bản xuất v1"
+QC2-T001-066,c07,0,9,traffic_light,QC2-17,chính,R-T001-5,no,đèn người đi bộ thêm ở v1 ghi color=unknown ở cả 7 frame dù đèn sáng; đã đổi sang off

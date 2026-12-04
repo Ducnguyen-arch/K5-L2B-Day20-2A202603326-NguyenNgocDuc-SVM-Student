@@ -1,0 +1,401 @@
+<?xml version='1.0' encoding='utf-8'?>
+<annotations>
+  <version>1.1</version>
+  <meta>
+    <task>
+      <id>33</id>
+      <name>C4</name>
+      <size>20</size>
+      <mode>annotation</mode>
+      <overlap>0</overlap>
+      <created>2026-12-04 09:33:45.249181+00:00</created>
+      <updated>2026-12-04 09:49:19.767462+00:00</updated>
+      <subset>default</subset>
+      <start_frame>0</start_frame>
+      <stop_frame>19</stop_frame>
+      <frame_filter />
+      <segments>
+        <segment>
+          <id>38</id>
+          <start>0</start>
+          <stop>19</stop>
+          </segment>
+      </segments>
+      <labels>
+        <label>
+          <name>lane</name>
+          <color>#ffd400</color>
+          <type>polyline</type>
+          <attributes>
+            <attribute>
+              <name>position</name>
+              <mutable>False</mutable>
+              <input_type>select</input_type>
+              <default_value>L1</default_value>
+              <values>L1
+R1
+L2
+R2
+other</values>
+            </attribute>
+            <attribute>
+              <name>style</name>
+              <mutable>False</mutable>
+              <input_type>select</input_type>
+              <default_value>solid</default_value>
+              <values>solid
+dashed</values>
+            </attribute>
+            <attribute>
+              <name>color</name>
+              <mutable>False</mutable>
+              <input_type>select</input_type>
+              <default_value>white</default_value>
+              <values>white
+yellow
+other</values>
+            </attribute>
+            <attribute>
+              <name>kind</name>
+              <mutable>False</mutable>
+              <input_type>select</input_type>
+              <default_value>single</default_value>
+              <values>single
+double</values>
+            </attribute>
+          </attributes>
+        </label>
+        <label>
+          <name>road_curb</name>
+          <color>#ff7f0e</color>
+          <type>polyline</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>stop_line</name>
+          <color>#ffffff</color>
+          <type>polyline</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>crosswalk</name>
+          <color>#e377c2</color>
+          <type>polygon</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>drivable</name>
+          <color>#2ca02c</color>
+          <type>polygon</type>
+          <attributes>
+            <attribute>
+              <name>area_type</name>
+              <mutable>False</mutable>
+              <input_type>select</input_type>
+              <default_value>direct</default_value>
+              <values>direct
+alternative</values>
+            </attribute>
+          </attributes>
+        </label>
+        <label>
+          <name>road_arrow</name>
+          <color>#17becf</color>
+          <type>polygon</type>
+          <attributes>
+            <attribute>
+              <name>direction</name>
+              <mutable>False</mutable>
+              <input_type>select</input_type>
+              <default_value>straight</default_value>
+              <values>straight
+left
+right
+straight_left
+straight_right
+u_turn
+other</values>
+            </attribute>
+          </attributes>
+        </label>
+        <label>
+          <name>road_text</name>
+          <color>#bcbd22</color>
+          <type>polygon</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>traffic_light</name>
+          <color>#d62728</color>
+          <type>rectangle</type>
+          <attributes>
+            <attribute>
+              <name>color</name>
+              <mutable>True</mutable>
+              <input_type>select</input_type>
+              <default_value>unknown</default_value>
+              <values>red
+yellow
+green
+off
+unknown</values>
+            </attribute>
+            <attribute>
+              <name>type</name>
+              <mutable>False</mutable>
+              <input_type>select</input_type>
+              <default_value>vehicle</default_value>
+              <values>vehicle
+pedestrian
+beacon</values>
+            </attribute>
+          </attributes>
+        </label>
+        <label>
+          <name>traffic_sign</name>
+          <color>#1f77b4</color>
+          <type>rectangle</type>
+          <attributes>
+            <attribute>
+              <name>group</name>
+              <mutable>False</mutable>
+              <input_type>select</input_type>
+              <default_value>prohibitory</default_value>
+              <values>prohibitory
+mandatory
+warning
+information
+supplementary
+other</values>
+            </attribute>
+          </attributes>
+        </label>
+      </labels>
+    </task>
+    <dumped>2026-12-04 10:14:06.898009+00:00</dumped>
+  </meta>
+  <image id="0" name="T001_c04_001.jpg" width="1280" height="720">
+    <polygon label="drivable" source="manual" occluded="0" points="107.66,688.49;274.26,580.59;349.08,534.24;384.81,509.54;406.52,493.42;421.74,483.22;435.21,474.50;443.51,468.43;450.21,464.52;483.57,441.70;504.51,442.39;510.79,442.39;524.05,442.39;533.13,442.39;543.60,444.49;575.70,454.96;610.60,464.73;645.50,474.50;674.81,485.67;771.83,526.15;892.57,568.72;1280.00,686.55;1280.00,700.86;1247.13,699.94;972.14,681.09;815.10,672.72;796.25,660.85;779.50,667.83;734.84,669.93;683.89,659.46;476.59,658.06;274.19,669.23;176.48,683.89;158.33,674.81;145.07,677.60;128.32,694.35;99.00,694.35" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <polyline label="lane" source="manual" occluded="0" points="99.00,694.35;353.35,530.44;443.51,468.43" z_order="0">
+      <attribute name="position">L1</attribute>
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+      <attribute name="kind">single</attribute>
+    </polyline>
+  </image>
+  <image id="1" name="T001_c04_002.jpg" width="1280" height="720">
+    <polygon label="drivable" source="manual" occluded="0" points="107.66,688.49;274.26,580.59;349.08,534.24;384.81,509.54;406.52,493.42;421.74,483.22;435.21,474.50;443.51,468.43;450.21,464.52;483.57,441.70;504.51,442.39;510.79,442.39;524.05,442.39;533.13,442.39;543.60,444.49;575.70,454.96;610.60,464.73;645.50,474.50;674.81,485.67;771.83,526.15;892.57,568.72;1217.20,681.00;1280.00,700.86;1247.13,699.94;972.14,681.09;815.10,672.72;796.25,660.85;779.50,667.83;734.84,669.93;683.89,659.46;476.59,658.06;274.19,669.23;176.48,683.89;158.33,674.81;145.07,677.60;128.32,694.35;99.00,694.35" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <polyline label="lane" source="manual" occluded="0" points="99.00,694.35;350.70,530.40;443.51,468.43" z_order="0">
+      <attribute name="position">L1</attribute>
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+      <attribute name="kind">single</attribute>
+    </polyline>
+  </image>
+  <image id="2" name="T001_c04_003.jpg" width="1280" height="720">
+    <polygon label="drivable" source="manual" occluded="0" points="107.66,688.49;274.26,580.59;349.08,534.24;384.81,509.54;406.52,493.42;421.74,483.22;435.21,474.50;443.51,468.43;450.21,464.52;483.57,441.70;504.51,442.39;510.79,442.39;524.05,442.39;533.13,442.39;543.60,444.49;575.70,454.96;610.60,464.73;645.50,474.50;674.81,485.67;778.80,524.20;896.50,566.80;1217.20,681.00;1280.00,700.86;1247.13,699.94;972.14,681.09;815.10,672.72;796.25,660.85;779.50,667.83;734.84,669.93;683.89,659.46;476.59,658.06;274.19,669.23;176.48,683.89;158.33,674.81;145.07,677.60;128.32,694.35;99.00,694.35" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <polyline label="lane" source="manual" occluded="0" points="99.00,694.35;337.80,535.10;441.30,468.00" z_order="0">
+      <attribute name="position">L1</attribute>
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+      <attribute name="kind">single</attribute>
+    </polyline>
+  </image>
+  <image id="3" name="T001_c04_004.jpg" width="1280" height="720">
+    <polygon label="drivable" source="manual" occluded="0" points="107.66,688.49;274.26,580.59;348.40,532.90;384.81,509.54;406.52,493.42;421.74,483.22;435.21,474.50;443.51,468.43;450.21,464.52;483.57,441.70;504.51,442.39;510.79,442.39;524.05,442.39;533.13,442.39;543.60,444.49;575.70,454.96;610.60,464.73;645.50,474.50;679.90,484.90;796.70,522.60;923.40,564.50;1276.60,678.90;1280.00,700.90;1247.13,699.94;972.14,681.09;815.10,672.72;796.25,660.85;779.50,667.83;734.84,669.93;683.89,659.46;476.59,658.06;274.19,669.23;176.48,683.89;158.33,674.81;145.07,677.60;128.32,694.35;99.00,694.35" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <polyline label="lane" source="manual" occluded="0" points="94.30,689.60;336.50,533.40;439.80,467.10" z_order="0">
+      <attribute name="position">L1</attribute>
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+      <attribute name="kind">single</attribute>
+    </polyline>
+  </image>
+  <image id="4" name="T001_c04_005.jpg" width="1280" height="720">
+    <polygon label="drivable" source="manual" occluded="0" points="107.66,688.49;274.26,580.59;348.40,532.90;384.81,509.54;406.52,493.42;421.74,483.22;435.21,474.50;443.51,468.43;450.21,464.52;483.57,441.70;504.51,442.39;510.79,442.39;524.05,442.39;533.13,442.39;543.60,444.49;575.70,454.96;610.60,464.73;645.50,474.50;674.81,485.67;803.90,524.20;934.20,566.10;1276.60,678.90;1280.00,700.90;1247.13,699.94;972.14,681.09;815.10,672.72;796.25,660.85;779.50,667.83;734.84,669.93;683.89,659.46;476.59,658.06;274.19,669.23;176.48,683.89;158.33,674.81;145.07,677.60;128.32,694.35;99.00,694.35" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <polyline label="lane" source="manual" occluded="0" points="94.30,689.60;343.10,526.00;439.80,467.10" z_order="0">
+      <attribute name="position">L1</attribute>
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+      <attribute name="kind">single</attribute>
+    </polyline>
+  </image>
+  <image id="5" name="T001_c04_006.jpg" width="1280" height="720">
+    <polygon label="drivable" source="manual" occluded="0" points="107.66,688.49;274.26,580.59;348.40,532.90;384.81,509.54;406.52,493.42;421.74,483.22;435.21,474.50;443.51,468.43;450.21,464.52;483.57,441.70;504.51,442.39;510.79,442.39;524.05,442.39;533.13,442.39;543.60,444.49;575.70,454.96;610.60,464.73;645.50,474.50;674.81,485.67;803.90,524.20;934.20,566.10;1280.00,678.10;1280.00,700.90;1247.13,699.94;972.14,681.09;815.10,672.72;796.25,660.85;779.50,667.83;734.84,669.93;683.89,659.46;476.59,658.06;274.19,669.23;176.48,683.89;158.33,674.81;145.07,677.60;128.32,694.35;99.00,694.35" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <polyline label="lane" source="manual" occluded="0" points="86.00,689.60;343.10,526.00;439.80,467.10" z_order="0">
+      <attribute name="position">L1</attribute>
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+      <attribute name="kind">single</attribute>
+    </polyline>
+  </image>
+  <image id="6" name="T001_c04_007.jpg" width="1280" height="720">
+    <polygon label="drivable" source="manual" occluded="0" points="107.66,688.49;274.26,580.59;348.40,532.90;384.81,509.54;406.52,493.42;421.74,483.22;435.21,474.50;443.51,468.43;450.21,464.52;483.79,441.90;504.51,442.39;510.79,442.39;524.05,442.39;533.13,442.39;543.60,444.49;575.70,454.96;610.60,464.73;645.50,474.50;674.81,485.67;803.90,524.20;934.20,566.10;1280.00,678.10;1280.00,696.05;1247.11,693.87;972.14,681.09;815.10,672.72;796.25,660.85;779.50,667.83;734.84,669.93;683.89,659.46;476.59,658.06;274.19,669.23;176.48,683.89;158.33,674.81;145.07,677.60;128.32,694.35;99.00,694.35" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <polyline label="lane" source="manual" occluded="0" points="87.20,690.00;350.73,522.53;439.80,467.10" z_order="0">
+      <attribute name="position">L1</attribute>
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+      <attribute name="kind">single</attribute>
+    </polyline>
+  </image>
+  <image id="7" name="T001_c04_008.jpg" width="1280" height="720">
+    <polygon label="drivable" source="manual" occluded="0" points="107.66,688.49;274.26,580.59;348.40,532.90;384.81,509.54;406.52,493.42;421.74,483.22;435.21,474.50;443.51,468.43;450.21,464.52;484.00,442.10;504.51,442.39;510.79,442.39;524.05,442.39;533.13,442.39;543.60,444.49;575.70,454.96;610.60,464.73;645.50,474.50;674.81,485.67;803.90,524.20;934.20,566.10;1280.00,678.10;1280.00,691.20;1247.10,687.80;972.14,681.09;815.10,672.72;796.25,660.85;779.50,667.83;734.84,669.93;683.89,659.46;476.59,658.06;274.19,669.23;176.48,683.89;158.33,674.81;145.07,677.60;128.32,694.35;99.00,694.35" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <polyline label="lane" source="manual" occluded="0" points="88.40,690.40;358.37,519.07;439.80,467.10" z_order="0">
+      <attribute name="position">L1</attribute>
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+      <attribute name="kind">single</attribute>
+    </polyline>
+  </image>
+  <image id="8" name="T001_c04_009.jpg" width="1280" height="720">
+    <polygon label="drivable" source="manual" occluded="0" points="107.66,688.49;274.26,580.59;348.40,532.90;384.81,509.54;406.52,493.42;421.74,483.22;435.21,474.50;443.51,468.43;450.21,464.52;484.00,442.10;504.51,442.39;510.79,442.61;524.20,442.61;533.13,442.39;543.60,444.49;575.70,454.96;610.60,464.73;645.50,474.50;674.81,485.67;803.90,524.20;938.03,569.47;1278.78,678.90;1280.00,691.20;1247.10,687.80;972.14,681.09;815.10,672.72;796.25,660.85;779.50,667.83;734.84,669.93;683.89,659.46;476.59,658.06;274.19,669.23;176.48,683.89;158.33,674.81;145.07,677.60;128.32,694.35;99.00,694.35" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <polyline label="lane" source="manual" occluded="0" points="89.60,690.80;366.00,515.60;439.80,467.10" z_order="0">
+      <attribute name="position">L1</attribute>
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+      <attribute name="kind">single</attribute>
+    </polyline>
+  </image>
+  <image id="9" name="T001_c04_010.jpg" width="1280" height="720">
+    <polygon label="drivable" source="manual" occluded="0" points="107.66,688.49;274.26,580.59;348.40,532.90;384.81,509.54;406.52,493.42;421.74,483.22;435.21,474.50;443.51,468.43;450.21,464.52;484.00,442.10;504.51,442.39;510.80,442.83;524.34,442.83;533.13,442.39;543.60,444.49;575.70,454.96;610.60,464.73;645.50,474.50;674.81,485.67;803.90,524.20;941.87,572.83;1275.10,676.93;1280.00,682.47;1280.00,691.20;1247.10,687.80;972.14,681.09;815.10,672.72;796.25,660.85;779.50,667.83;734.84,669.93;683.89,659.46;476.59,658.06;274.19,669.23;176.48,683.89;158.33,674.81;145.07,677.60;128.32,694.35;99.00,694.35" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <polyline label="lane" source="manual" occluded="0" points="89.60,690.80;364.40,513.30;439.80,467.10" z_order="0">
+      <attribute name="position">L1</attribute>
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+      <attribute name="kind">single</attribute>
+    </polyline>
+  </image>
+  <image id="10" name="T001_c04_011.jpg" width="1280" height="720">
+    <polygon label="drivable" source="manual" occluded="0" points="107.66,688.49;274.26,580.59;348.40,532.90;384.81,509.54;406.52,493.42;421.74,483.22;435.21,474.50;443.51,468.43;450.21,464.52;484.00,442.10;504.51,442.39;510.80,443.05;524.48,443.05;533.13,442.39;543.60,444.49;575.70,454.96;610.60,464.73;645.50,474.50;674.81,485.67;803.90,524.20;945.70,576.20;1272.65,676.35;1280.00,684.65;1280.00,691.20;1247.10,687.80;972.14,681.09;815.10,672.72;796.25,660.85;779.50,667.83;734.84,669.93;683.89,659.46;476.59,658.06;274.19,669.23;176.48,683.89;158.33,674.81;145.07,677.60;128.32,694.35;99.00,694.35" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <polyline label="lane" source="manual" occluded="0" points="88.40,677.50;363.10,513.60;440.80,467.10" z_order="0">
+      <attribute name="position">L1</attribute>
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+      <attribute name="kind">single</attribute>
+    </polyline>
+  </image>
+  <image id="11" name="T001_c04_012.jpg" width="1280" height="720">
+    <polygon label="drivable" source="manual" occluded="0" points="107.66,688.49;274.26,580.59;348.40,532.90;384.81,509.54;406.52,493.42;421.74,483.22;435.21,474.50;443.51,468.43;450.21,464.52;484.00,442.10;504.51,442.39;510.80,443.26;524.62,443.26;533.13,442.39;543.60,444.49;575.70,454.96;610.60,464.73;645.50,474.50;674.81,485.67;803.90,524.20;949.53,579.57;1270.20,675.77;1280.00,686.83;1280.00,691.20;1247.10,687.80;972.14,681.09;815.10,672.72;796.25,660.85;779.50,667.83;734.84,669.93;683.89,659.46;476.59,658.06;274.19,669.23;176.48,683.89;158.33,674.81;145.07,677.60;128.32,694.35;99.00,694.35" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <polyline label="lane" source="manual" occluded="0" points="46.80,701.60;363.10,513.60;440.80,467.10" z_order="0">
+      <attribute name="position">L1</attribute>
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+      <attribute name="kind">single</attribute>
+    </polyline>
+  </image>
+  <image id="12" name="T001_c04_013.jpg" width="1280" height="720">
+    <polygon label="drivable" source="manual" occluded="0" points="107.66,688.49;274.26,580.59;348.40,532.90;384.81,509.54;406.52,493.42;421.74,483.22;435.21,474.50;443.51,468.43;450.21,464.52;484.00,442.10;504.51,442.39;510.80,443.48;524.76,443.48;533.13,442.39;543.60,444.49;575.70,454.96;610.60,464.73;645.50,474.50;674.81,485.67;803.90,524.20;953.37,582.93;1267.75,675.18;1280.00,689.02;1280.00,691.20;1247.10,687.80;972.14,681.09;815.10,672.72;796.25,660.85;779.50,667.83;734.84,669.93;683.89,659.46;476.59,658.06;274.19,669.23;176.48,683.89;158.33,674.81;145.07,677.60;128.32,694.35;99.00,694.35" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <polyline label="lane" source="manual" occluded="0" points="18.20,708.60;363.10,513.60;440.80,467.10" z_order="0">
+      <attribute name="position">L1</attribute>
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+      <attribute name="kind">single</attribute>
+    </polyline>
+  </image>
+  <image id="13" name="T001_c04_014.jpg" width="1280" height="720">
+    <polygon label="drivable" source="manual" occluded="0" points="107.66,688.49;274.26,580.59;348.40,532.90;384.81,509.54;406.52,493.42;421.74,483.22;435.21,474.50;443.51,468.43;450.21,464.52;484.00,442.10;504.51,442.39;510.80,443.70;524.90,443.70;533.13,442.39;543.60,444.49;575.70,454.96;610.60,464.73;645.50,474.50;674.81,485.67;803.90,524.20;957.20,586.30;1265.30,674.60;1280.00,691.20;1247.10,687.80;972.14,681.09;815.10,672.72;796.25,660.85;779.50,667.83;734.84,669.93;683.89,659.46;476.59,658.06;274.19,669.23;176.48,683.89;158.33,674.81;145.07,677.60;128.32,694.35;99.00,694.35" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <polyline label="lane" source="manual" occluded="0" points="17.85,705.80;363.10,513.60;440.80,467.10" z_order="0">
+      <attribute name="position">L1</attribute>
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+      <attribute name="kind">single</attribute>
+    </polyline>
+  </image>
+  <image id="14" name="T001_c04_015.jpg" width="1280" height="720">
+    <polygon label="drivable" source="manual" occluded="0" points="107.66,688.49;274.26,580.59;348.40,532.90;384.81,509.54;406.52,493.42;421.74,483.22;435.21,474.50;443.51,468.43;450.21,464.52;484.00,442.10;504.51,442.39;511.30,445.30;524.90,443.70;531.20,445.40;542.50,447.80;577.40,459.10;611.50,469.70;645.50,474.50;674.81,485.67;803.90,524.20;957.20,586.30;1222.00,673.90;1280.00,691.20;1247.10,687.80;972.14,681.09;815.10,672.72;796.25,660.85;779.50,667.83;734.84,669.93;683.89,659.46;476.59,658.06;274.19,669.23;176.48,683.89;158.33,674.81;145.07,677.60;128.32,694.35;99.00,694.35" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <polyline label="lane" source="manual" occluded="0" points="17.50,703.00;363.10,513.60;440.80,467.10" z_order="0">
+      <attribute name="position">L1</attribute>
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+      <attribute name="kind">single</attribute>
+    </polyline>
+  </image>
+  <image id="15" name="T001_c04_016.jpg" width="1280" height="720">
+    <polygon label="drivable" source="manual" occluded="0" points="107.66,688.49;274.26,580.59;348.40,532.90;384.81,509.54;406.52,493.42;421.74,483.22;435.21,474.50;443.51,468.43;450.21,464.52;482.90,444.90;503.20,446.10;511.30,445.30;524.70,445.40;531.20,445.40;542.50,447.80;577.40,459.10;611.50,469.70;643.60,479.60;674.81,485.67;803.90,524.20;957.20,586.30;1222.00,673.90;1280.00,691.20;1247.10,687.80;972.14,681.09;815.10,672.72;796.25,660.85;779.50,667.83;734.84,669.93;683.89,659.46;476.59,658.06;274.19,669.23;176.48,683.89;158.33,674.81;145.07,677.60;128.32,694.35;99.00,694.35" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <polyline label="lane" source="manual" occluded="0" points="155.35,622.75;171.80,614.05;401.95,490.35;440.80,467.10" z_order="0">
+      <attribute name="position">L1</attribute>
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+      <attribute name="kind">single</attribute>
+    </polyline>
+  </image>
+  <image id="16" name="T001_c04_017.jpg" width="1280" height="720">
+    <polygon label="drivable" source="manual" occluded="0" points="101.60,679.40;268.20,577.60;342.40,532.30;380.60,508.90;406.52,493.42;421.74,483.22;435.21,474.50;443.51,468.43;450.21,464.52;482.90,444.90;503.20,446.10;511.30,445.30;524.70,445.40;531.20,445.40;542.50,447.80;577.40,459.10;611.50,469.70;643.60,479.60;674.16,488.18;803.90,524.20;957.20,586.30;1222.00,673.90;1280.00,691.20;1247.10,687.80;972.14,681.09;815.10,672.72;796.25,660.85;779.50,667.83;734.84,669.93;683.89,659.46;476.59,658.06;274.19,669.23;176.48,683.89;158.33,674.81;145.07,677.60;128.32,694.35;91.80,687.70" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <polyline label="lane" source="manual" occluded="0" points="293.20,542.50;326.10,525.10;440.80,467.10" z_order="0">
+      <attribute name="position">L1</attribute>
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+      <attribute name="kind">single</attribute>
+    </polyline>
+  </image>
+  <image id="17" name="T001_c04_018.jpg" width="1280" height="720">
+    <polygon label="drivable" source="manual" occluded="0" points="88.40,651.70;267.50,558.70;343.00,520.40;403.00,488.30;417.50,480.30;432.00,473.20;441.90,468.10;446.00,465.70;450.20,463.50;482.90,444.90;503.20,446.10;511.30,445.30;524.70,445.40;531.20,445.40;542.50,447.80;577.40,459.10;611.50,469.70;643.60,479.60;673.50,490.70;803.90,524.20;957.20,586.30;1222.00,673.90;1280.00,691.20;1247.10,687.80;972.14,681.09;815.10,672.72;796.25,660.85;779.50,667.83;734.84,669.93;683.89,659.46;476.59,658.06;274.19,669.23;176.48,683.89;158.33,674.81;145.07,677.60;128.32,694.35;20.60,687.70" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <polyline label="lane" source="manual" occluded="0" points="3.70,683.90;358.40,505.90;441.30,465.20" z_order="0">
+      <attribute name="position">L1</attribute>
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+      <attribute name="kind">single</attribute>
+    </polyline>
+  </image>
+  <image id="18" name="T001_c04_019.jpg" width="1280" height="720">
+    <polygon label="drivable" source="manual" occluded="0" points="88.40,651.70;267.50,558.70;343.00,520.40;403.00,488.30;417.50,480.30;432.00,473.20;441.90,468.10;446.00,465.70;450.20,463.50;482.90,444.90;503.20,446.10;511.30,445.30;524.70,445.40;530.40,449.60;541.10,451.10;576.30,461.60;610.10,471.40;639.70,483.80;673.50,490.70;803.90,524.20;957.20,586.30;1222.00,673.90;1280.00,691.20;1247.10,687.80;972.14,681.09;815.10,672.72;796.25,660.85;779.50,667.83;734.84,669.93;683.89,659.46;476.59,658.06;274.19,669.23;176.48,683.89;158.33,674.81;145.07,677.60;128.32,694.35;20.60,687.70" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <polyline label="lane" source="manual" occluded="0" points="1.70,677.90;358.40,505.90;441.30,465.20" z_order="0">
+      <attribute name="position">L1</attribute>
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+      <attribute name="kind">single</attribute>
+    </polyline>
+  </image>
+  <image id="19" name="T001_c04_020.jpg" width="1280" height="720">
+    <polygon label="drivable" source="manual" occluded="0" points="81.10,644.40;267.50,558.70;343.00,520.40;403.00,488.30;417.50,480.30;432.00,473.20;441.90,468.10;446.00,465.70;450.20,463.50;482.90,444.90;503.20,446.10;511.30,445.30;524.70,445.40;530.40,449.60;541.10,451.10;576.30,461.60;610.10,471.40;639.70,483.80;672.70,494.60;793.90,535.80;957.20,586.30;1222.00,673.90;1280.00,691.20;1247.10,687.80;972.14,681.09;815.10,672.72;796.25,660.85;779.50,667.83;734.84,669.93;683.89,659.46;476.59,658.06;274.19,669.23;176.48,683.89;158.33,674.81;145.07,677.60;128.32,694.35;7.90,681.70" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+    <polyline label="lane" source="manual" occluded="0" points="0.00,674.60;358.40,505.90;441.30,465.20" z_order="0">
+      <attribute name="position">L1</attribute>
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+      <attribute name="kind">single</attribute>
+    </polyline>
+  </image>
+</annotations>

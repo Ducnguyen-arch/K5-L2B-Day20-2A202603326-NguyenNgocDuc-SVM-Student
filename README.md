@@ -146,6 +146,43 @@ Hỗ trợ phân biệt màu: Settings (F2) → Workspace → Always show object
 
 100 điểm: Guideline 12 · Đồng thuận 13 · Ca khó và đề xuất 15 · QA và quyết định 15 · Kết quả nhãn 25 · Slide 10 · Exit ticket + retro 10. Xem [rubric](Rubric.md) và [hồ sơ cần nộp](SUBMISSION.md#2-gói-nộp-thư-mục-submission). Mỗi thành viên [nộp cùng link fork public trên LMS](SUBMISSION.md#nộp-link-trên-lms).
 
+## Hồ sơ nộp của nhóm T001
+
+Bài nộp nằm trong thư mục [`submission/`](submission). Nhóm T001 dùng **10 clip 4 s tự cắt** từ một
+video dashcam Creative Commons, nên không dùng bộ clip bắt buộc trong `session.md`.
+
+| File | Nội dung |
+|---|---|
+| `submission/session.md` | Mã phiên, hình thức làm bài, clip phải gán |
+| `submission/sources.csv` | Nguồn, giấy phép, mốc cắt, điều kiện quay, ghi chú lỗi cho 10 clip |
+| `submission/clip_metadata.csv` | Metadata từng clip: nguồn, lớp phần tử đường, độ nét, độ khó |
+| `submission/guideline_v0.pdf` · `guideline_v1.md` · `guideline_v1.pdf` | Guideline trước và sau 5 CR đã duyệt |
+| `submission/changelog.md` | Nhật ký thay đổi v0 → v1, mỗi dòng gắn CR ID và số đo |
+| `submission/cvat_export/v0/` · `v1/` | XML CVAT của 10 clip; `v1` là bản cuối sau khi sửa |
+| `submission/iaa_report.md` | Đồng thuận: F1, κ, α, ID switch, flicker |
+| `submission/edge_cases.csv` · `cr_form.csv` · `cr_ids.txt` | Ca bất đồng và 6 form đề xuất (5 đã duyệt, 1 chờ duyệt) |
+| `submission/qc2_sheet.csv` · `decision.md` | Phiếu QC 2 (66 nhãn) và memo quyết định ✓ Release |
+| `submission/gold_report.md` | So bản v1 với team-gold: F1 = 1,000 (15,0/15), kappa, ID switch + tổng hợp QC 2 |
+| `submission/prelabel_report.md` | Nguồn pre-label, tỉ lệ accept / edit / delete, track model bỏ sót |
+| `submission/exit_ticket_retro.md` | Ba câu tự chấm và ba câu retro của nhóm |
+| `submission/present.pdf` | Bản trình bày 5 slide theo khuôn Day 20 |
+| `submission/prelabel/` | Bản pre-label và bản đã review |
+| `submission/code/` | Script nhóm tự viết, kèm README giải thích từng script |
+
+**Nguồn clip.** Cả 10 clip cắt từ
+[Lái xe vào trung tâm Nha Trang từ cao tốc Cam Lâm](https://www.youtube.com/watch?v=mLbwXWPyGmc) —
+kênh Cao Duy Phong, đăng 18/06/2026, giấy phép **CC BY 4.0 (Creative Commons Attribution)**.
+Bản gốc lưu ở `raw/v05.mp4` (không commit).
+
+**Kiểm lại số liệu trước khi nộp** (chạy từ thư mục gốc):
+
+```powershell
+py submission/code/measure_iaa.py            # F1, κ, α, ID switch, flicker
+py submission/code/measure_images_f1.py      # F1 cho 3 clip xuất ở định dạng CVAT for images
+py submission/code/verify_qc2_sheet.py       # qc2_sheet.csv khớp XML v1 thật
+py submission/code/verify_submission_numbers.py
+```
+
 ## Cấu trúc repo
 
 ```text
@@ -156,6 +193,7 @@ cvat/labels.json   nhãn Road v2.0 cho CVAT (sinh từ svmlab/taxonomy.py)
 templates/         guideline, changelog, edge case, CR, Phiếu QC 2, memo, metadata, exit ticket và retro
 lab/AGENTS.md      tóm tắt nhiệm vụ buổi lab
 data/              không chứa clip; xem data/README.md
+submission/        hồ sơ nộp của nhóm T001 (xem mục trên)
 ```
 
 ## Gỡ lỗi

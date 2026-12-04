@@ -1,0 +1,643 @@
+<?xml version='1.0' encoding='utf-8'?>
+<annotations>
+  <version>1.1</version>
+  <meta>
+    <job>
+      <id>28</id>
+      <size>20</size>
+      <mode>annotation</mode>
+      <overlap>0</overlap>
+      <created>2026-12-04 09:07:41.072218+00:00</created>
+      <updated>2026-12-04 10:13:05.504036+00:00</updated>
+      <subset>default</subset>
+      <start_frame>0</start_frame>
+      <stop_frame>19</stop_frame>
+      <frame_filter />
+      <segments>
+        <segment>
+          <id>28</id>
+          <start>0</start>
+          <stop>19</stop>
+          </segment>
+      </segments>
+      <labels>
+        <label>
+          <name>lane</name>
+          <color>#ffd400</color>
+          <type>polyline</type>
+          <attributes>
+            <attribute>
+              <name>position</name>
+              <mutable>False</mutable>
+              <input_type>select</input_type>
+              <default_value>L1</default_value>
+              <values>L1
+R1
+L2
+R2
+other</values>
+            </attribute>
+            <attribute>
+              <name>style</name>
+              <mutable>False</mutable>
+              <input_type>select</input_type>
+              <default_value>solid</default_value>
+              <values>solid
+dashed</values>
+            </attribute>
+            <attribute>
+              <name>color</name>
+              <mutable>False</mutable>
+              <input_type>select</input_type>
+              <default_value>white</default_value>
+              <values>white
+yellow
+other</values>
+            </attribute>
+            <attribute>
+              <name>kind</name>
+              <mutable>False</mutable>
+              <input_type>select</input_type>
+              <default_value>single</default_value>
+              <values>single
+double</values>
+            </attribute>
+          </attributes>
+        </label>
+        <label>
+          <name>road_curb</name>
+          <color>#ff7f0e</color>
+          <type>polyline</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>stop_line</name>
+          <color>#ffffff</color>
+          <type>polyline</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>crosswalk</name>
+          <color>#e377c2</color>
+          <type>polygon</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>drivable</name>
+          <color>#2ca02c</color>
+          <type>polygon</type>
+          <attributes>
+            <attribute>
+              <name>area_type</name>
+              <mutable>False</mutable>
+              <input_type>select</input_type>
+              <default_value>direct</default_value>
+              <values>direct
+alternative</values>
+            </attribute>
+          </attributes>
+        </label>
+        <label>
+          <name>road_arrow</name>
+          <color>#17becf</color>
+          <type>polygon</type>
+          <attributes>
+            <attribute>
+              <name>direction</name>
+              <mutable>False</mutable>
+              <input_type>select</input_type>
+              <default_value>straight</default_value>
+              <values>straight
+left
+right
+straight_left
+straight_right
+u_turn
+other</values>
+            </attribute>
+          </attributes>
+        </label>
+        <label>
+          <name>road_text</name>
+          <color>#bcbd22</color>
+          <type>polygon</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>traffic_light</name>
+          <color>#d62728</color>
+          <type>rectangle</type>
+          <attributes>
+            <attribute>
+              <name>color</name>
+              <mutable>True</mutable>
+              <input_type>select</input_type>
+              <default_value>unknown</default_value>
+              <values>red
+yellow
+green
+off
+unknown</values>
+            </attribute>
+            <attribute>
+              <name>type</name>
+              <mutable>False</mutable>
+              <input_type>select</input_type>
+              <default_value>vehicle</default_value>
+              <values>vehicle
+pedestrian
+beacon</values>
+            </attribute>
+          </attributes>
+        </label>
+        <label>
+          <name>traffic_sign</name>
+          <color>#1f77b4</color>
+          <type>rectangle</type>
+          <attributes>
+            <attribute>
+              <name>group</name>
+              <mutable>False</mutable>
+              <input_type>select</input_type>
+              <default_value>prohibitory</default_value>
+              <values>prohibitory
+mandatory
+warning
+information
+supplementary
+other</values>
+            </attribute>
+          </attributes>
+        </label>
+      </labels>
+    </job>
+    <dumped>2026-12-04 10:50:26.012941+00:00</dumped>
+  </meta>
+  <image id="0" name="T001_c08_001.jpg" width="1280" height="720">
+    <polyline label="road_curb" source="manual" occluded="0" points="597.80,463.90;611.60,468.00;724.60,504.90;860.00,554.00;1029.00,605.00;1280.00,668.00" z_order="0">
+    </polyline>
+    <polyline label="lane" source="manual" occluded="0" points="0.00,615.00;200.00,535.00;339.20,477.00;371.20,465.30" z_order="0">
+      <attribute name="position">L1</attribute>
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+      <attribute name="kind">single</attribute>
+    </polyline>
+    <polygon label="drivable" source="manual" occluded="0" points="0.78,632.23;304.92,498.47;369.41,466.63;373.39,488.92;391.71,476.98;460.18,478.65;460.18,444.09;490.51,437.17;495.85,457.15;503.57,454.84;511.21,444.89;509.70,438.68;515.03,436.05;520.45,444.49;529.29,436.05;535.42,434.86;532.71,459.46;539.64,463.28;556.91,456.36;555.40,498.63;568.94,516.15;584.86,518.54;600.78,495.45;599.19,469.17;928.02,583.03;1211.70,667.19;1280.00,685.09;1280.00,688.74;1276.74,700.23;1205.33,703.41;1137.09,689.56;785.34,674.67;632.95,662.97;456.04,661.85;464.56,635.18;452.77,621.32;434.70,620.29;415.51,618.14;399.51,624.59;390.99,638.44;393.14,654.37;211.93,667.19;69.09,694.89;53.09,689.56;36.05,685.34;21.08,692.74;5.16,700.23;0.00,701.09;0.00,633.68" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+  </image>
+  <image id="1" name="T001_c08_002.jpg" width="1280" height="720">
+    <polyline label="road_curb" source="manual" occluded="0" points="568.00,446.00;601.00,466.00;757.00,520.00;946.00,581.00;1257.00,669.00;1280.00,675.00" z_order="0">
+    </polyline>
+    <polyline label="lane" source="manual" occluded="0" points="0.00,615.00;203.00,534.00;365.20,468.20;374.20,465.30" z_order="0">
+      <attribute name="position">L1</attribute>
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+      <attribute name="kind">single</attribute>
+    </polyline>
+    <polygon label="drivable" source="manual" occluded="0" points="0.78,632.23;304.92,498.47;369.41,466.63;378.00,486.61;390.70,480.14;458.89,481.07;462.64,464.30;478.76,439.38;493.42,447.18;502.03,445.97;506.26,446.75;509.40,446.44;515.92,443.03;519.57,441.20;529.84,439.03;535.42,434.86;538.65,448.08;543.37,464.64;557.01,461.83;556.70,497.37;568.94,516.15;584.86,518.54;600.78,495.45;599.19,469.17;928.02,583.03;1211.70,667.19;1280.00,685.09;1280.00,688.74;1276.74,700.23;1205.33,703.41;1137.09,689.56;785.34,674.67;632.95,662.97;463.52,661.88;474.08,639.94;462.29,621.91;447.80,617.29;425.01,614.87;402.50,628.74;393.09,643.22;397.62,657.63;211.93,667.19;69.09,694.89;53.09,689.56;36.05,685.34;21.08,692.74;5.16,700.23;0.00,701.09;0.00,633.68" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+  </image>
+  <image id="2" name="T001_c08_003.jpg" width="1280" height="720">
+    <polyline label="lane" source="manual" occluded="0" points="0.00,624.90;90.90,579.90;270.00,507.00;349.60,477.60;375.20,467.00" z_order="0">
+      <attribute name="position">L1</attribute>
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+      <attribute name="kind">single</attribute>
+    </polyline>
+    <polyline label="road_curb" source="manual" occluded="0" points="601.80,466.60;608.00,466.00;757.00,513.00;946.00,574.00;1257.00,662.00;1280.00,668.00" z_order="0">
+    </polyline>
+    <polygon label="drivable" source="manual" occluded="0" points="0.78,632.23;304.92,498.47;369.41,466.63;382.60,484.30;389.70,483.30;457.60,483.50;465.10,484.50;467.00,441.60;491.00,437.20;500.50,437.10;501.30,448.60;509.10,454.20;516.80,450.00;518.70,437.90;530.40,442.00;535.42,434.86;544.60,436.70;547.10,466.00;557.10,467.30;558.00,496.10;568.94,516.15;584.86,518.54;600.78,495.45;599.19,469.17;928.02,583.03;1211.70,667.19;1280.00,685.09;1280.00,688.74;1276.74,700.23;1205.33,703.41;1137.09,689.56;785.34,674.67;632.95,662.97;471.00,661.90;483.60,644.70;471.80,622.50;460.90,614.30;434.50,611.60;405.50,632.90;395.20,648.00;402.10,660.90;211.93,667.19;69.09,694.89;53.09,689.56;36.05,685.34;21.08,692.74;5.16,700.23;0.00,701.09;0.00,633.68" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+  </image>
+  <image id="3" name="T001_c08_004.jpg" width="1280" height="720">
+    <polyline label="road_curb" source="manual" occluded="0" points="611.60,463.70;618.80,467.00;757.00,513.00;946.00,567.00;1257.00,662.00;1280.00,668.00" z_order="0">
+    </polyline>
+    <polyline label="lane" source="manual" occluded="0" points="0.00,601.00;203.00,527.00;371.20,469.10;382.00,464.40" z_order="0">
+      <attribute name="position">L1</attribute>
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+      <attribute name="kind">single</attribute>
+    </polyline>
+    <polygon label="drivable" source="manual" occluded="0" points="0.78,632.23;304.92,498.47;381.60,467.30;382.60,484.30;389.70,483.30;457.60,483.50;469.00,483.10;473.20,440.20;491.00,437.20;502.00,435.20;504.90,447.20;513.90,454.20;521.10,450.30;523.70,437.20;530.40,442.00;535.80,439.20;549.80,438.60;551.40,464.90;557.10,467.30;558.00,496.10;568.94,516.15;592.20,517.30;602.40,494.90;599.19,469.17;928.02,583.03;1211.70,667.19;1280.00,685.09;1280.00,688.74;1276.74,700.23;1205.33,703.41;1137.09,689.56;785.34,674.67;632.95,662.97;471.00,661.90;483.60,644.70;471.80,622.50;460.90,614.30;434.50,611.60;405.50,632.90;395.20,648.00;402.10,660.90;211.93,667.19;69.09,694.89;53.09,689.56;36.05,685.34;21.08,692.74;5.16,700.23;0.00,701.09;0.00,633.68" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+  </image>
+  <image id="4" name="T001_c08_005.jpg" width="1280" height="720">
+    <polyline label="road_curb" source="manual" occluded="0" points="595.00,446.00;628.00,466.00;757.00,507.00;946.00,561.00;1257.00,655.00;1280.00,660.00" z_order="0">
+    </polyline>
+    <polyline label="lane" source="manual" occluded="0" points="0.00,595.00;203.00,520.00;378.00,459.00;480.00,432.00" z_order="0">
+      <attribute name="position">L1</attribute>
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+      <attribute name="kind">single</attribute>
+    </polyline>
+    <polygon label="drivable" source="manual" occluded="0" points="0.78,632.23;304.92,498.47;381.60,467.30;382.60,484.30;389.70,483.30;457.60,483.50;469.00,483.10;473.20,440.20;491.00,437.20;502.00,435.20;504.90,447.20;513.90,454.20;521.10,450.30;523.70,437.20;530.40,442.00;535.80,439.20;549.80,438.60;551.40,464.90;557.10,467.30;558.00,496.10;568.94,516.15;592.20,517.30;602.40,494.90;599.19,469.17;928.02,583.03;1211.70,667.19;1280.00,685.09;1280.00,688.74;1276.74,700.23;1205.33,703.41;1137.09,689.56;785.34,674.67;632.95,662.97;471.00,661.90;483.60,644.70;471.80,622.50;460.90,614.30;434.50,611.60;405.50,632.90;395.20,648.00;402.10,660.90;211.93,667.19;69.09,694.89;53.09,689.56;36.05,685.34;21.08,692.74;5.16,700.23;0.00,701.09;0.00,633.68" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+  </image>
+  <image id="5" name="T001_c08_006.jpg" width="1280" height="720">
+    <polygon label="crosswalk" source="manual" occluded="0" points="310.00,487.00;567.00,487.00;592.00,512.00;278.00,510.00" z_order="0">
+    </polygon>
+    <polyline label="road_curb" source="manual" occluded="0" points="601.00,450.00;642.00,470.00;757.00,507.00;946.00,554.00;1257.00,648.00;1280.00,652.00" z_order="0">
+    </polyline>
+    <polyline label="lane" source="manual" occluded="0" points="0.00,601.00;54.00,581.00;203.00,520.00;378.00,466.00;480.00,435.00" z_order="0">
+      <attribute name="position">L1</attribute>
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+      <attribute name="kind">single</attribute>
+    </polyline>
+    <polygon label="drivable" source="manual" occluded="0" points="0.78,632.23;304.92,498.47;381.60,467.30;382.60,484.30;389.70,483.30;457.60,483.50;477.00,483.00;477.00,440.00;491.00,437.20;502.00,435.20;504.90,447.20;513.90,454.20;521.10,450.30;523.70,437.20;530.40,442.00;535.80,439.20;549.80,438.60;551.40,464.90;557.10,467.30;558.00,496.10;568.94,516.15;592.20,517.30;602.40,494.90;599.19,469.17;928.02,583.03;1211.70,667.19;1280.00,685.09;1280.00,688.74;1276.74,700.23;1205.33,703.41;1137.09,689.56;785.34,674.67;632.95,662.97;471.00,661.90;483.60,644.70;471.80,622.50;460.90,614.30;434.50,611.60;405.50,632.90;395.20,648.00;402.10,660.90;211.93,667.19;69.09,694.89;53.09,689.56;36.05,685.34;21.08,692.74;5.16,700.23;0.00,701.09;0.00,633.68" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+  </image>
+  <image id="6" name="T001_c08_007.jpg" width="1280" height="720">
+    <polygon label="crosswalk" source="manual" occluded="0" points="336.00,496.00;680.10,498.90;764.70,534.10;259.00,525.00" z_order="0">
+    </polygon>
+    <polyline label="lane" source="manual" occluded="0" points="1.10,625.30;216.20,533.20;370.20,474.40;389.30,466.80" z_order="0">
+      <attribute name="position">L1</attribute>
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+      <attribute name="kind">single</attribute>
+    </polyline>
+    <polyline label="road_curb" source="manual" occluded="0" points="615.00,453.00;662.00,473.00;811.00,520.00;1014.00,574.00;1257.00,662.00;1280.00,667.00" z_order="0">
+    </polyline>
+    <polygon label="drivable" source="manual" occluded="0" points="0.78,632.23;304.92,498.47;381.60,467.30;382.60,484.30;389.70,483.30;457.60,483.50;483.00,483.00;483.00,440.00;491.00,437.20;502.00,435.20;504.90,447.20;513.90,454.20;521.10,450.30;523.70,437.20;530.40,442.00;535.80,439.20;549.80,438.60;551.40,464.90;557.10,467.30;558.00,496.10;568.94,516.15;592.20,517.30;602.40,494.90;599.19,469.17;928.02,583.03;1211.70,667.19;1280.00,685.09;1280.00,688.74;1276.74,700.23;1205.33,703.41;1137.09,689.56;785.34,674.67;632.95,662.97;471.00,661.90;490.60,644.70;483.90,619.30;466.70,607.90;434.50,611.60;410.60,640.60;421.40,658.20;402.10,660.90;211.93,667.19;69.09,694.89;53.09,689.56;36.05,685.34;21.08,692.74;5.16,700.23;0.00,701.09;0.00,633.68" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+  </image>
+  <image id="7" name="T001_c08_008.jpg" width="1280" height="720">
+    <polygon label="crosswalk" source="manual" occluded="0" points="304.00,503.00;718.30,509.60;838.90,558.90;220.00,544.00" z_order="0">
+    </polygon>
+    <polyline label="lane" source="manual" occluded="0" points="0.00,620.00;161.40,557.80;354.20,482.20;394.80,466.80" z_order="0">
+      <attribute name="position">L1</attribute>
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+      <attribute name="kind">single</attribute>
+    </polyline>
+    <polyline label="road_curb" source="manual" occluded="0" points="662.70,473.20;689.00,480.00;838.00,527.00;1081.00,588.00;1257.00,648.00;1280.00,652.00" z_order="0">
+    </polyline>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="777.00" ytl="391.00" xbr="791.00" ybr="410.00" z_order="0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <polygon label="drivable" source="manual" occluded="0" points="0.78,632.23;304.92,498.47;396.80,468.90;396.40,482.50;397.00,483.00;457.60,483.50;487.00,483.00;487.00,440.00;491.00,437.20;502.00,435.20;504.90,447.20;513.90,454.20;521.10,450.30;523.70,437.20;530.40,442.00;535.80,439.20;549.80,438.60;551.40,464.90;557.10,467.30;558.00,496.10;568.94,516.15;592.20,517.30;602.40,494.90;601.00,481.00;640.00,483.00;674.00,481.00;678.00,488.00;928.02,583.03;1211.70,667.19;1280.00,685.09;1280.00,688.74;1276.74,700.23;1205.33,703.41;1137.09,689.56;785.34,674.67;632.95,662.97;471.00,661.90;483.60,644.70;471.80,622.50;460.90,614.30;434.50,611.60;405.50,632.90;395.20,648.00;402.10,660.90;211.93,667.19;69.09,694.89;53.09,689.56;36.05,685.34;21.08,692.74;5.16,700.23;0.00,701.09;0.00,633.68" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+  </image>
+  <image id="8" name="T001_c08_009.jpg" width="1280" height="720">
+    <polyline label="lane" source="manual" occluded="0" points="3.90,631.20;139.60,570.00;282.10,512.70;368.00,478.50;400.90,463.20" z_order="0">
+      <attribute name="position">L1</attribute>
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+      <attribute name="kind">single</attribute>
+    </polyline>
+    <polygon label="crosswalk" source="manual" occluded="0" points="284.00,507.00;708.20,507.60;907.60,578.50;135.00,567.00" z_order="0">
+    </polygon>
+    <polyline label="road_curb" source="manual" occluded="0" points="662.00,466.00;702.00,484.00;865.00,530.00;1081.00,588.00;1257.00,635.00;1280.00,640.00" z_order="0">
+    </polyline>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="800.00" ytl="388.00" xbr="813.00" ybr="410.00" z_order="0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <polygon label="drivable" source="manual" occluded="0" points="0.78,632.23;310.00,503.30;401.50,468.50;401.60,483.00;404.50,485.70;457.60,483.50;491.00,483.00;491.00,440.00;491.00,437.20;502.00,435.20;504.90,447.20;513.90,454.20;521.10,450.30;523.70,437.20;530.40,442.00;535.80,439.20;549.80,438.60;551.40,464.90;557.10,467.30;558.00,496.10;568.94,516.15;592.20,517.30;602.40,494.90;604.00,487.00;650.00,489.00;695.00,486.00;698.00,503.00;928.02,583.03;1211.70,667.19;1280.00,685.09;1280.00,688.74;1276.74,700.23;1205.33,703.41;1137.09,689.56;785.34,674.67;632.95,662.97;471.00,661.90;483.60,644.70;471.80,622.50;460.90,614.30;434.50,611.60;405.50,632.90;395.20,648.00;402.10,660.90;211.93,667.19;69.09,694.89;53.09,689.56;36.05,685.34;21.08,692.74;5.16,700.23;0.00,701.09;0.70,642.60" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+  </image>
+  <image id="9" name="T001_c08_010.jpg" width="1280" height="720">
+    <box label="traffic_sign" source="manual" occluded="0" xtl="816.00" ytl="389.00" xbr="833.00" ybr="408.00" z_order="0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <polyline label="lane" source="manual" occluded="0" points="0.00,628.00;146.80,569.90;272.20,517.40;353.60,487.80;401.00,466.40" z_order="0">
+      <attribute name="position">L1</attribute>
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+      <attribute name="kind">single</attribute>
+    </polyline>
+    <polyline label="road_curb" source="manual" occluded="0" points="682.00,473.00;723.00,493.00;878.00,534.00;1081.00,594.00;1257.00,662.00;1280.00,668.00" z_order="0">
+    </polyline>
+    <polygon label="crosswalk" source="manual" occluded="0" points="243.00,534.00;802.80,534.90;1047.20,619.90;54.00,621.00" z_order="0">
+    </polygon>
+    <polygon label="drivable" source="manual" occluded="0" points="0.78,632.23;304.92,498.47;381.60,467.30;382.60,484.30;408.00,483.00;457.60,483.50;491.00,483.00;491.00,440.00;491.00,437.20;502.00,435.20;504.90,447.20;513.90,454.20;521.10,450.30;523.70,437.20;530.40,442.00;535.80,439.20;549.80,438.60;551.40,464.90;557.10,467.30;558.00,496.10;568.94,516.15;592.20,517.30;602.40,494.90;604.00,487.00;650.00,489.00;695.00,486.00;698.00,503.00;928.02,583.03;1211.70,667.19;1280.00,685.09;1280.00,688.74;1276.74,700.23;1205.33,703.41;1137.09,689.56;785.34,674.67;632.95,662.97;471.00,661.90;483.60,644.70;471.80,622.50;460.90,614.30;434.50,611.60;405.50,632.90;395.20,648.00;402.10,660.90;211.93,667.19;69.09,694.89;53.09,689.56;36.05,685.34;21.08,692.74;5.16,700.23;0.00,701.09;0.00,633.68" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+  </image>
+  <image id="10" name="T001_c08_011.jpg" width="1280" height="720">
+    <box label="traffic_sign" source="manual" occluded="0" xtl="596.00" ytl="395.00" xbr="606.00" ybr="404.00" z_order="0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="577.00" ytl="407.00" xbr="582.00" ybr="414.00" z_order="0">
+      <attribute name="group">information</attribute>
+    </box>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="637.00" ytl="398.00" xbr="642.00" ybr="407.00" z_order="0">
+      <attribute name="group">information</attribute>
+    </box>
+    <polyline label="lane" source="manual" occluded="0" points="5.10,638.20;154.10,573.40;297.00,513.00;398.90,468.60;411.80,464.10" z_order="0">
+      <attribute name="position">L1</attribute>
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+      <attribute name="kind">single</attribute>
+    </polyline>
+    <polygon label="crosswalk" source="manual" occluded="0" points="189.00,554.00;893.50,567.20;1244.30,676.90;0.00,669.00;0.00,620.00" z_order="0">
+    </polygon>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="606.00" ytl="402.00" xbr="616.00" ybr="411.00" z_order="0">
+      <attribute name="group">warning</attribute>
+    </box>
+    <polyline label="road_curb" source="manual" occluded="0" points="716.00,484.00;757.00,500.00;946.00,554.00;1149.00,615.00;1257.00,655.00;1280.00,660.00" z_order="0">
+    </polyline>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="845.00" ytl="385.00" xbr="862.00" ybr="405.00" z_order="0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="641.00" ytl="390.00" xbr="651.00" ybr="398.00" z_order="0">
+      <attribute name="group">information</attribute>
+    </box>
+    <polygon label="drivable" source="manual" occluded="0" points="0.78,632.23;304.92,498.47;381.60,467.30;382.60,484.30;414.00,482.00;457.60,483.50;502.10,487.90;505.50,444.00;505.90,440.40;508.50,443.80;504.90,447.20;510.80,443.10;515.90,436.70;523.70,437.20;530.40,442.00;537.60,453.90;555.50,444.30;567.00,460.60;566.20,470.40;567.70,496.60;574.94,516.15;598.20,517.30;605.40,494.90;616.60,491.70;655.40,499.10;717.70,497.10;720.00,511.00;928.02,583.03;1211.70,667.19;1280.00,685.09;1280.00,688.74;1276.74,700.23;1205.33,703.41;1137.09,689.56;785.34,674.67;632.95,662.97;479.10,661.40;492.70,639.50;488.00,619.20;475.20,609.50;434.50,611.60;414.10,633.40;423.80,661.40;402.10,660.90;211.93,667.19;69.09,694.89;53.09,689.56;36.05,685.34;21.08,692.74;5.16,700.23;0.00,701.09;0.00,633.68" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+  </image>
+  <image id="11" name="T001_c08_012.jpg" width="1280" height="720">
+    <box label="traffic_sign" source="manual" occluded="0" xtl="644.00" ytl="397.00" xbr="650.00" ybr="407.00" z_order="0">
+      <attribute name="group">information</attribute>
+    </box>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="611.00" ytl="401.00" xbr="622.00" ybr="411.00" z_order="0">
+      <attribute name="group">warning</attribute>
+    </box>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="600.00" ytl="394.00" xbr="610.00" ybr="404.00" z_order="0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <polyline label="lane" source="manual" occluded="0" points="0.00,648.40;89.30,607.40;218.60,552.10;351.00,493.00;402.20,469.70;414.60,464.80" z_order="0">
+      <attribute name="position">L1</attribute>
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+      <attribute name="kind">single</attribute>
+    </polyline>
+    <polygon label="crosswalk" source="manual" occluded="0" points="122.00,594.00;980.50,597.40;1241.40,677.70;0.00,675.00;0.00,645.00" z_order="0">
+    </polygon>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="869.00" ytl="382.00" xbr="889.00" ybr="405.00" z_order="0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <polyline label="road_curb" source="manual" occluded="0" points="757.00,493.00;784.00,507.00;946.00,554.00;1149.00,608.00;1257.00,648.00;1280.00,652.00" z_order="0">
+    </polyline>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="649.00" ytl="388.00" xbr="660.00" ybr="397.00" z_order="0">
+      <attribute name="group">information</attribute>
+    </box>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="580.00" ytl="407.00" xbr="586.00" ybr="414.00" z_order="0">
+      <attribute name="group">information</attribute>
+    </box>
+    <polygon label="drivable" source="manual" occluded="0" points="2.90,652.60;415.10,472.10;415.20,479.00;414.60,484.90;429.50,487.50;460.00,482.00;507.00,482.00;507.00,440.00;509.00,437.00;514.00,436.00;531.00,437.00;533.00,451.00;545.00,452.00;547.00,438.00;549.00,438.00;550.00,438.00;549.80,438.60;562.40,464.90;568.10,467.30;569.00,496.10;579.94,516.15;598.20,517.30;611.50,499.40;636.60,493.30;644.50,506.60;747.50,507.70;772.70,517.50;928.02,583.03;1211.70,667.19;1280.00,685.09;1280.00,688.74;1276.74,700.23;1205.33,703.41;1137.09,689.56;785.34,674.67;632.95,662.97;471.00,661.90;495.40,644.00;490.30,618.80;469.80,611.30;435.20,619.00;425.50,641.00;427.70,660.60;402.10,660.90;211.93,667.19;69.09,694.89;53.09,689.56;36.05,685.34;21.08,692.74;5.16,700.23;0.00,701.09;0.00,661.50" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+  </image>
+  <image id="12" name="T001_c08_013.jpg" width="1280" height="720">
+    <box label="traffic_sign" source="manual" occluded="0" xtl="617.00" ytl="401.00" xbr="628.00" ybr="411.00" z_order="0">
+      <attribute name="group">warning</attribute>
+    </box>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="605.00" ytl="393.00" xbr="615.00" ybr="404.00" z_order="0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="657.00" ytl="387.00" xbr="669.00" ybr="396.00" z_order="0">
+      <attribute name="group">information</attribute>
+    </box>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="652.00" ytl="396.00" xbr="658.00" ybr="407.00" z_order="0">
+      <attribute name="group">information</attribute>
+    </box>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="582.00" ytl="407.00" xbr="590.00" ybr="414.00" z_order="0">
+      <attribute name="group">information</attribute>
+    </box>
+    <polyline label="road_curb" source="manual" occluded="0" points="790.00,500.00;811.00,513.00;946.00,547.00;1149.00,601.00;1257.00,635.00;1280.00,640.00" z_order="0">
+    </polyline>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="901.00" ytl="381.00" xbr="923.00" ybr="405.00" z_order="0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <polyline label="lane" source="manual" occluded="0" points="0.60,652.30;122.00,593.10;277.60,524.30;378.00,480.00;422.50,465.40" z_order="0">
+      <attribute name="position">L1</attribute>
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+      <attribute name="kind">single</attribute>
+    </polyline>
+    <polygon label="drivable" source="manual" occluded="0" points="0.80,658.40;316.90,513.00;423.20,468.20;424.20,486.50;437.50,486.90;497.10,488.60;510.70,490.30;515.60,441.20;513.00,437.00;514.00,436.00;531.00,437.00;533.00,451.00;545.00,452.00;547.00,438.00;549.00,438.00;550.00,438.00;549.80,438.60;570.40,464.90;576.10,467.30;577.00,496.10;587.94,516.15;606.20,517.30;615.00,495.00;616.00,478.00;643.00,478.00;645.00,498.00;671.70,514.30;776.00,511.00;789.80,514.90;824.40,535.40;928.02,583.03;1211.70,667.19;1280.00,685.09;1280.00,688.74;1276.74,700.23;1205.33,703.41;1137.09,689.56;785.34,674.67;632.95,662.97;485.30,664.80;500.30,637.10;490.40,616.80;471.40,612.40;442.10,619.20;424.10,638.60;433.40,661.30;397.80,664.70;211.93,667.19;69.09,694.89;51.20,698.50;33.50,699.40;17.90,697.90;5.16,700.23;0.00,701.09;0.60,668.20" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+  </image>
+  <image id="13" name="T001_c08_014.jpg" width="1280" height="720">
+    <polyline label="lane" source="manual" occluded="0" points="0.00,615.00;189.00,554.00;311.00,507.00;403.20,475.30;429.80,466.30" z_order="0">
+      <attribute name="position">L1</attribute>
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+      <attribute name="kind">single</attribute>
+    </polyline>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="930.00" ytl="378.00" xbr="954.00" ybr="403.00" z_order="0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="620.00" ytl="400.00" xbr="632.00" ybr="410.00" z_order="0">
+      <attribute name="group">warning</attribute>
+    </box>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="663.00" ytl="385.00" xbr="676.00" ybr="394.00" z_order="0">
+      <attribute name="group">information</attribute>
+    </box>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="657.00" ytl="394.00" xbr="664.00" ybr="407.00" z_order="0">
+      <attribute name="group">information</attribute>
+    </box>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="585.00" ytl="406.00" xbr="592.00" ybr="413.00" z_order="0">
+      <attribute name="group">information</attribute>
+    </box>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="607.00" ytl="393.00" xbr="618.00" ybr="403.00" z_order="0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <polyline label="road_curb" source="manual" occluded="0" points="838.00,507.00;865.00,520.00;1014.00,554.00;1216.00,608.00;1280.00,622.00" z_order="0">
+    </polyline>
+    <polygon label="drivable" source="manual" occluded="0" points="4.60,662.90;321.40,514.10;426.90,469.70;431.70,488.90;445.00,480.20;460.00,482.00;517.00,481.00;517.00,440.00;519.00,437.00;523.00,436.00;531.00,437.00;533.00,451.00;545.00,452.00;547.00,438.00;549.00,438.00;550.00,438.00;549.80,438.60;573.40,464.90;579.10,467.30;580.00,496.10;590.94,516.15;609.20,517.30;615.00,495.00;616.00,478.00;662.00,476.00;664.00,497.00;695.00,524.00;810.00,527.00;840.00,512.00;845.00,554.00;928.02,583.03;1211.70,667.19;1280.00,685.09;1280.00,688.74;1276.74,700.23;1205.33,703.41;1137.09,689.56;785.34,674.67;632.95,662.97;499.10,663.90;511.30,629.80;495.50,619.50;460.90,614.30;441.90,623.40;429.90,646.90;439.60,665.70;396.90,666.10;211.93,667.19;69.09,694.89;56.90,703.00;34.10,703.20;18.50,703.60;5.16,700.23;0.00,701.09;0.00,674.60" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+  </image>
+  <image id="14" name="T001_c08_015.jpg" width="1280" height="720">
+    <box label="traffic_sign" source="manual" occluded="0" xtl="967.00" ytl="373.00" xbr="992.00" ybr="400.00" z_order="0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="611.00" ytl="391.00" xbr="623.00" ybr="402.00" z_order="0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <polyline label="lane" source="manual" occluded="0" points="0.00,621.00;95.00,581.00;270.00,513.00;392.00,473.00;480.00,446.00" z_order="0">
+      <attribute name="position">L1</attribute>
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+      <attribute name="kind">single</attribute>
+    </polyline>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="626.00" ytl="398.00" xbr="638.00" ybr="409.00" z_order="0">
+      <attribute name="group">warning</attribute>
+    </box>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="672.00" ytl="382.00" xbr="686.00" ybr="392.00" z_order="0">
+      <attribute name="group">information</attribute>
+    </box>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="666.00" ytl="392.00" xbr="673.00" ybr="405.00" z_order="0">
+      <attribute name="group">information</attribute>
+    </box>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="586.00" ytl="405.00" xbr="594.00" ybr="413.00" z_order="0">
+      <attribute name="group">information</attribute>
+    </box>
+    <polyline label="road_curb" source="manual" occluded="0" points="865.00,520.00;932.00,540.00;1081.00,594.00;1257.00,662.00;1280.00,668.00" z_order="0">
+    </polyline>
+    <polygon label="drivable" source="manual" occluded="0" points="0.78,632.23;304.92,498.47;381.60,467.30;382.60,484.30;433.00,481.00;460.00,482.00;521.00,483.00;521.00,440.00;523.00,437.00;526.00,436.00;531.00,437.00;533.00,451.00;545.00,452.00;547.00,438.00;549.00,438.00;550.00,438.00;549.80,438.60;577.40,464.90;583.10,467.30;584.00,496.10;594.94,516.15;613.20,517.30;619.00,495.00;622.00,478.00;684.00,476.00;686.00,497.00;725.00,538.00;880.00,541.00;905.00,520.00;908.00,550.00;951.00,555.00;1102.00,610.00;1280.00,673.00;1280.00,688.74;1276.74,700.23;1205.33,703.41;1137.09,689.56;785.34,674.67;632.95,662.97;471.00,661.90;483.60,644.70;471.80,622.50;460.90,614.30;434.50,611.60;405.50,632.90;395.20,648.00;402.10,660.90;211.93,667.19;69.09,694.89;53.09,689.56;36.05,685.34;21.08,692.74;5.16,700.23;0.00,701.09;0.00,633.68" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+  </image>
+  <image id="15" name="T001_c08_016.jpg" width="1280" height="720">
+    <box label="traffic_sign" source="manual" occluded="0" xtl="587.00" ytl="405.00" xbr="595.00" ybr="413.00" z_order="0">
+      <attribute name="group">information</attribute>
+    </box>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="676.00" ytl="391.00" xbr="683.00" ybr="403.00" z_order="0">
+      <attribute name="group">information</attribute>
+    </box>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="616.00" ytl="390.00" xbr="629.00" ybr="402.00" z_order="0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <polyline label="lane" source="manual" occluded="0" points="0.00,648.00;135.00,581.00;270.00,520.00;392.00,473.00;480.00,446.00" z_order="0">
+      <attribute name="position">L1</attribute>
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+      <attribute name="kind">single</attribute>
+    </polyline>
+    <polyline label="road_curb" source="manual" occluded="0" points="946.00,534.00;1000.00,547.00;1149.00,594.00;1257.00,635.00;1280.00,640.00" z_order="0">
+    </polyline>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="1016.00" ytl="362.00" xbr="1038.00" ybr="389.00" z_order="0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="632.00" ytl="397.00" xbr="645.00" ybr="409.00" z_order="0">
+      <attribute name="group">warning</attribute>
+    </box>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="682.00" ytl="380.00" xbr="697.00" ybr="391.00" z_order="0">
+      <attribute name="group">information</attribute>
+    </box>
+    <polygon label="drivable" source="manual" occluded="0" points="0.78,632.23;304.92,498.47;381.60,467.30;382.60,484.30;433.00,481.00;460.00,482.00;521.00,483.00;521.00,440.00;523.00,437.00;526.00,436.00;541.00,437.00;543.00,451.00;556.00,452.00;558.00,438.00;560.00,438.00;562.00,438.00;565.00,439.00;577.40,464.90;583.10,467.30;584.00,496.10;594.94,516.15;613.20,517.30;619.00,495.00;622.00,478.00;715.00,474.00;718.00,505.00;780.00,562.00;962.00,563.00;996.00,536.00;998.00,564.00;1046.00,583.00;1267.00,667.00;1280.00,672.00;1280.00,688.74;1276.74,700.23;1205.33,703.41;1137.09,689.56;785.34,674.67;632.95,662.97;471.00,661.90;483.60,644.70;471.80,622.50;460.90,614.30;434.50,611.60;405.50,632.90;395.20,648.00;402.10,660.90;211.93,667.19;69.09,694.89;53.09,689.56;36.05,685.34;21.08,692.74;5.16,700.23;0.00,701.09;0.00,633.68" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+  </image>
+  <image id="16" name="T001_c08_017.jpg" width="1280" height="720">
+    <box label="traffic_sign" source="manual" occluded="0" xtl="620.00" ytl="389.00" xbr="632.00" ybr="402.00" z_order="0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <polyline label="lane" source="manual" occluded="0" points="0.00,648.00;135.00,588.00;270.00,527.00;392.00,476.00;473.00,449.00" z_order="0">
+      <attribute name="position">L1</attribute>
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+      <attribute name="kind">single</attribute>
+    </polyline>
+    <polyline label="road_curb" source="manual" occluded="0" points="1054.00,561.00;1135.00,594.00;1257.00,635.00;1280.00,640.00" z_order="0">
+    </polyline>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="640.00" ytl="396.00" xbr="653.00" ybr="408.00" z_order="0">
+      <attribute name="group">warning</attribute>
+    </box>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="694.00" ytl="378.00" xbr="710.00" ybr="389.00" z_order="0">
+      <attribute name="group">information</attribute>
+    </box>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="688.00" ytl="389.00" xbr="694.00" ybr="402.00" z_order="0">
+      <attribute name="group">information</attribute>
+    </box>
+    <polygon label="drivable" source="manual" occluded="0" points="0.78,632.23;304.92,498.47;381.60,467.30;382.60,484.30;433.00,481.00;460.00,482.00;524.00,482.00;524.00,440.00;526.00,437.00;528.00,436.00;547.00,437.00;549.00,451.00;562.00,452.00;564.00,438.00;566.00,438.00;568.00,438.00;570.00,439.00;581.40,464.90;587.10,467.30;588.00,496.10;598.94,516.15;617.20,517.30;619.00,495.00;622.00,478.00;750.00,468.00;749.00,505.00;760.00,545.00;856.00,597.00;1000.00,598.00;1131.00,578.00;1133.00,614.00;1267.00,663.00;1280.00,668.00;1280.00,688.74;1276.74,700.23;1205.33,703.41;1137.09,689.56;785.34,674.67;632.95,662.97;471.00,661.90;483.60,644.70;471.80,622.50;460.90,614.30;434.50,611.60;405.50,632.90;395.20,648.00;402.10,660.90;211.93,667.19;69.09,694.89;53.09,689.56;36.05,685.34;21.08,692.74;5.16,700.23;0.00,701.09;0.00,633.68" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+  </image>
+  <image id="17" name="T001_c08_018.jpg" width="1280" height="720">
+    <polyline label="road_curb" source="manual" occluded="0" points="637.00,454.00;733.00,468.00;799.00,471.00" z_order="0">
+    </polyline>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="1111.00" ytl="354.00" xbr="1151.00" ybr="392.00" z_order="0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="645.00" ytl="394.00" xbr="658.00" ybr="407.00" z_order="0">
+      <attribute name="group">warning</attribute>
+    </box>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="703.00" ytl="375.00" xbr="718.00" ybr="386.00" z_order="0">
+      <attribute name="group">information</attribute>
+    </box>
+    <polyline label="lane" source="manual" occluded="0" points="0.00,615.00;135.00,567.00;270.00,520.00;392.00,473.00;473.00,446.00" z_order="0">
+      <attribute name="position">L1</attribute>
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+      <attribute name="kind">single</attribute>
+    </polyline>
+    <polyline label="lane" source="manual" occluded="0" points="733.00,479.00;795.00,490.00" z_order="0">
+      <attribute name="position">R1</attribute>
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+      <attribute name="kind">single</attribute>
+    </polyline>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="625.00" ytl="387.00" xbr="636.00" ybr="400.00" z_order="0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="697.00" ytl="386.00" xbr="703.00" ybr="400.00" z_order="0">
+      <attribute name="group">information</attribute>
+    </box>
+    <polygon label="drivable" source="manual" occluded="0" points="0.78,632.23;304.92,498.47;381.60,467.30;382.60,484.30;433.00,481.00;460.00,482.00;524.00,482.00;524.00,440.00;526.00,437.00;528.00,436.00;547.00,437.00;549.00,451.00;562.00,452.00;564.00,438.00;566.00,438.00;568.00,438.00;570.00,439.00;593.00,462.00;596.00,466.00;598.00,495.00;605.00,513.00;622.00,513.00;632.00,492.00;634.00,472.00;796.00,466.00;795.00,540.00;811.00,568.00;940.00,603.00;968.00,652.00;1010.00,650.00;1046.00,640.00;1267.00,648.00;1280.00,650.00;1280.00,688.74;1276.74,700.23;1205.33,703.41;1137.09,689.56;785.34,674.67;632.95,662.97;471.00,661.90;483.60,644.70;471.80,622.50;460.90,614.30;434.50,611.60;405.50,632.90;395.20,648.00;402.10,660.90;211.93,667.19;69.09,694.89;53.09,689.56;36.05,685.34;21.08,692.74;5.16,700.23;0.00,701.09;0.00,633.68" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+  </image>
+  <image id="18" name="T001_c08_019.jpg" width="1280" height="720">
+    <box label="traffic_sign" source="manual" occluded="0" xtl="1180.00" ytl="342.00" xbr="1227.00" ybr="385.00" z_order="0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="708.00" ytl="384.00" xbr="715.00" ybr="398.00" z_order="0">
+      <attribute name="group">information</attribute>
+    </box>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="715.00" ytl="371.00" xbr="731.00" ybr="384.00" z_order="0">
+      <attribute name="group">information</attribute>
+    </box>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="652.00" ytl="393.00" xbr="667.00" ybr="407.00" z_order="0">
+      <attribute name="group">warning</attribute>
+    </box>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="628.00" ytl="386.00" xbr="640.00" ybr="399.00" z_order="0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <polyline label="road_curb" source="manual" occluded="0" points="638.00,454.00;732.00,472.00;885.00,483.00" z_order="0">
+    </polyline>
+    <polyline label="lane" source="manual" occluded="0" points="744.00,484.00;868.00,508.00" z_order="0">
+      <attribute name="position">R1</attribute>
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+      <attribute name="kind">single</attribute>
+    </polyline>
+    <polyline label="lane" source="manual" occluded="0" points="0.00,635.00;81.00,608.00;243.00,540.00;378.00,486.00;459.00,453.00" z_order="0">
+      <attribute name="position">L1</attribute>
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+      <attribute name="kind">single</attribute>
+    </polyline>
+    <polygon label="drivable" source="manual" occluded="0" points="0.78,632.23;304.92,498.47;381.60,467.30;382.60,484.30;433.00,481.00;460.00,482.00;527.00,482.00;527.00,440.00;529.00,437.00;531.00,436.00;547.00,437.00;549.00,451.00;562.00,452.00;564.00,438.00;566.00,438.00;568.00,438.00;570.00,439.00;597.00,462.00;600.00,466.00;603.00,495.00;610.00,511.00;627.00,511.00;637.00,492.00;640.00,470.00;700.00,468.00;866.00,484.00;866.00,560.00;880.00,600.00;905.00,608.00;940.00,603.00;1130.00,622.00;1137.00,690.00;785.34,674.67;632.95,662.97;471.00,661.90;483.60,644.70;471.80,622.50;460.90,614.30;434.50,611.60;405.50,632.90;395.20,648.00;402.10,660.90;211.93,667.19;69.09,694.89;53.09,689.56;36.05,685.34;21.08,692.74;5.16,700.23;0.00,701.09;0.00,633.68" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+  </image>
+  <image id="19" name="T001_c08_020.jpg" width="1280" height="720">
+    <box label="traffic_sign" source="manual" occluded="0" xtl="720.00" ytl="381.00" xbr="727.00" ybr="397.00" z_order="0">
+      <attribute name="group">information</attribute>
+    </box>
+    <polyline label="lane" source="manual" occluded="0" points="0.00,635.00;54.00,615.00;216.00,547.00;365.00,486.00;440.10,463.00" z_order="0">
+      <attribute name="position">L1</attribute>
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+      <attribute name="kind">single</attribute>
+    </polyline>
+    <polyline label="road_curb" source="manual" occluded="0" points="647.00,459.00;752.00,476.00;875.00,489.00;1007.00,498.00;1022.90,500.00" z_order="0">
+    </polyline>
+    <polyline label="lane" source="manual" occluded="0" points="761.00,487.00;875.00,507.00;980.00,533.00" z_order="0">
+      <attribute name="position">R1</attribute>
+      <attribute name="style">solid</attribute>
+      <attribute name="color">white</attribute>
+      <attribute name="kind">single</attribute>
+    </polyline>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="632.00" ytl="384.00" xbr="645.00" ybr="398.00" z_order="0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="659.00" ytl="391.00" xbr="674.00" ybr="406.00" z_order="0">
+      <attribute name="group">warning</attribute>
+    </box>
+    <box label="traffic_sign" source="manual" occluded="0" xtl="727.00" ytl="367.00" xbr="745.00" ybr="381.00" z_order="0">
+      <attribute name="group">information</attribute>
+    </box>
+    <polygon label="drivable" source="manual" occluded="0" points="0.78,632.23;324.90,511.80;381.10,488.30;437.50,469.00;443.50,487.70;459.50,481.50;528.00,482.00;528.00,440.00;530.00,437.00;532.00,436.00;547.00,437.00;549.00,451.00;562.00,452.00;564.00,438.00;566.00,438.00;568.00,438.00;570.00,439.00;600.00,462.00;603.00,466.00;606.00,495.00;614.00,510.00;632.00,510.00;642.00,492.00;645.00,470.00;700.00,468.00;815.00,491.00;982.00,529.00;980.00,600.00;994.00,640.00;1008.00,666.00;1030.00,673.00;1062.00,668.00;1085.00,688.00;785.34,674.67;632.95,662.97;539.00,665.90;558.00,638.70;543.60,619.10;509.70,616.90;491.80,627.90;481.60,649.20;490.10,664.30;402.10,660.90;209.00,676.10;69.09,694.89;53.09,689.56;36.05,685.34;21.08,692.74;5.16,700.23;0.00,701.09;0.00,633.68" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+  </image>
+</annotations>

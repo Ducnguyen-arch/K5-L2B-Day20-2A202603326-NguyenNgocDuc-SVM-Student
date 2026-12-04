@@ -1,0 +1,281 @@
+<?xml version='1.0' encoding='utf-8'?>
+<annotations>
+  <version>1.1</version>
+  <meta>
+    <task>
+      <id>34</id>
+      <name>C3</name>
+      <size>20</size>
+      <mode>annotation</mode>
+      <overlap>0</overlap>
+      <created>2026-12-04 09:49:42.524528+00:00</created>
+      <updated>2026-12-04 09:59:45.591515+00:00</updated>
+      <subset>default</subset>
+      <start_frame>0</start_frame>
+      <stop_frame>19</stop_frame>
+      <frame_filter />
+      <segments>
+        <segment>
+          <id>39</id>
+          <start>0</start>
+          <stop>19</stop>
+          </segment>
+      </segments>
+      <labels>
+        <label>
+          <name>lane</name>
+          <color>#ffd400</color>
+          <type>polyline</type>
+          <attributes>
+            <attribute>
+              <name>position</name>
+              <mutable>False</mutable>
+              <input_type>select</input_type>
+              <default_value>L1</default_value>
+              <values>L1
+R1
+L2
+R2
+other</values>
+            </attribute>
+            <attribute>
+              <name>style</name>
+              <mutable>False</mutable>
+              <input_type>select</input_type>
+              <default_value>solid</default_value>
+              <values>solid
+dashed</values>
+            </attribute>
+            <attribute>
+              <name>color</name>
+              <mutable>False</mutable>
+              <input_type>select</input_type>
+              <default_value>white</default_value>
+              <values>white
+yellow
+other</values>
+            </attribute>
+            <attribute>
+              <name>kind</name>
+              <mutable>False</mutable>
+              <input_type>select</input_type>
+              <default_value>single</default_value>
+              <values>single
+double</values>
+            </attribute>
+          </attributes>
+        </label>
+        <label>
+          <name>road_curb</name>
+          <color>#ff7f0e</color>
+          <type>polyline</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>stop_line</name>
+          <color>#ffffff</color>
+          <type>polyline</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>crosswalk</name>
+          <color>#e377c2</color>
+          <type>polygon</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>drivable</name>
+          <color>#2ca02c</color>
+          <type>polygon</type>
+          <attributes>
+            <attribute>
+              <name>area_type</name>
+              <mutable>False</mutable>
+              <input_type>select</input_type>
+              <default_value>direct</default_value>
+              <values>direct
+alternative</values>
+            </attribute>
+          </attributes>
+        </label>
+        <label>
+          <name>road_arrow</name>
+          <color>#17becf</color>
+          <type>polygon</type>
+          <attributes>
+            <attribute>
+              <name>direction</name>
+              <mutable>False</mutable>
+              <input_type>select</input_type>
+              <default_value>straight</default_value>
+              <values>straight
+left
+right
+straight_left
+straight_right
+u_turn
+other</values>
+            </attribute>
+          </attributes>
+        </label>
+        <label>
+          <name>road_text</name>
+          <color>#bcbd22</color>
+          <type>polygon</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>traffic_light</name>
+          <color>#d62728</color>
+          <type>rectangle</type>
+          <attributes>
+            <attribute>
+              <name>color</name>
+              <mutable>True</mutable>
+              <input_type>select</input_type>
+              <default_value>unknown</default_value>
+              <values>red
+yellow
+green
+off
+unknown</values>
+            </attribute>
+            <attribute>
+              <name>type</name>
+              <mutable>False</mutable>
+              <input_type>select</input_type>
+              <default_value>vehicle</default_value>
+              <values>vehicle
+pedestrian
+beacon</values>
+            </attribute>
+          </attributes>
+        </label>
+        <label>
+          <name>traffic_sign</name>
+          <color>#1f77b4</color>
+          <type>rectangle</type>
+          <attributes>
+            <attribute>
+              <name>group</name>
+              <mutable>False</mutable>
+              <input_type>select</input_type>
+              <default_value>prohibitory</default_value>
+              <values>prohibitory
+mandatory
+warning
+information
+supplementary
+other</values>
+            </attribute>
+          </attributes>
+        </label>
+      </labels>
+    </task>
+    <dumped>2026-12-04 10:14:42.647311+00:00</dumped>
+  </meta>
+  <image id="0" name="T001_c03_001.jpg" width="1280" height="720">
+    <polygon label="drivable" source="manual" occluded="0" points="0.00,513.04;152.72,483.11;203.33,470.02;228.97,472.01;269.99,471.47;277.23,480.15;297.44,482.08;575.28,675.54;300.09,697.01;142.05,720.00;0.00,720.00" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+  </image>
+  <image id="1" name="T001_c03_002.jpg" width="1280" height="720">
+    <polygon label="drivable" source="manual" occluded="0" points="0.00,513.04;152.72,483.11;205.60,473.60;227.60,476.10;267.70,476.40;277.23,480.15;319.10,490.50;556.40,675.50;300.09,697.01;142.05,720.00;0.00,720.00" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+  </image>
+  <image id="2" name="T001_c03_003.jpg" width="1280" height="720">
+    <polygon label="drivable" source="manual" occluded="0" points="0.00,515.30;153.60,485.80;205.60,473.60;227.60,476.10;267.70,476.40;297.10,477.90;320.90,489.60;556.40,675.50;300.09,697.01;142.05,720.00;0.00,720.00" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+  </image>
+  <image id="3" name="T001_c03_004.jpg" width="1280" height="720">
+    <polygon label="drivable" source="manual" occluded="0" points="0.00,517.70;154.90,488.50;209.40,476.80;232.50,479.60;267.40,479.00;297.10,477.90;343.90,486.70;536.50,677.90;300.09,697.01;142.05,720.00;0.00,720.00" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+  </image>
+  <image id="4" name="T001_c03_005.jpg" width="1280" height="720">
+    <polygon label="drivable" source="manual" occluded="0" points="0.00,517.70;154.90,489.80;210.70,480.20;231.20,480.30;269.40,483.70;297.10,477.90;364.10,487.40;536.50,677.90;300.09,697.01;142.05,720.00;0.00,720.00" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+  </image>
+  <image id="5" name="T001_c03_006.jpg" width="1280" height="720">
+    <polygon label="drivable" source="manual" occluded="0" points="0.00,521.60;155.70,492.50;211.10,482.10;234.70,486.50;274.10,486.00;302.90,480.20;364.10,487.40;536.50,677.90;300.09,697.01;142.05,720.00;0.00,720.00" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+  </image>
+  <image id="6" name="T001_c03_007.jpg" width="1280" height="720">
+    <polygon label="drivable" source="manual" occluded="0" points="0.00,521.60;155.70,492.50;211.10,482.10;231.60,492.30;283.10,490.70;302.90,480.20;387.50,489.20;551.80,679.90;300.09,697.01;142.05,720.00;0.00,720.00" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+  </image>
+  <image id="7" name="T001_c03_008.jpg" width="1280" height="720">
+    <polygon label="drivable" source="manual" occluded="0" points="0.00,521.60;155.70,497.90;196.20,491.60;207.30,504.00;271.80,501.10;311.50,480.20;393.90,483.60;577.20,685.50;300.09,697.01;142.05,720.00;0.00,720.00" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+  </image>
+  <image id="8" name="T001_c03_009.jpg" width="1280" height="720">
+    <polygon label="drivable" source="manual" occluded="0" points="0.00,528.80;155.70,497.90;167.90,514.20;209.00,514.80;260.70,510.90;311.50,480.20;418.70,490.20;566.30,675.90;300.09,697.01;142.05,720.00;0.00,720.00" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+  </image>
+  <image id="9" name="T001_c03_010.jpg" width="1280" height="720">
+    <polygon label="drivable" source="manual" occluded="0" points="0.00,528.80;68.90,520.90;98.20,537.20;212.50,532.30;260.70,510.90;311.50,480.20;435.80,487.50;586.10,674.10;300.09,697.01;142.05,720.00;0.00,720.00" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+  </image>
+  <image id="10" name="T001_c03_011.jpg" width="1280" height="720">
+    <polygon label="drivable" source="manual" occluded="0" points="3.20,583.70;72.10,587.90;132.90,578.40;212.50,532.30;260.70,510.90;311.50,480.20;435.80,487.50;586.10,674.10;300.09,697.01;142.05,720.00;0.00,720.00" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+  </image>
+  <image id="11" name="T001_c03_012.jpg" width="1280" height="720">
+    <polygon label="drivable" source="manual" occluded="0" points="1.30,630.80;74.80,597.20;96.70,525.40;206.70,503.10;252.10,493.80;313.40,481.00;455.70,487.50;662.20,667.10;300.09,697.01;142.05,720.00;0.00,720.00" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+  </image>
+  <image id="12" name="T001_c03_013.jpg" width="1280" height="720">
+    <polygon label="drivable" source="manual" occluded="0" points="1.30,630.80;0.50,549.60;96.70,525.40;206.70,503.10;252.10,497.90;313.40,481.00;462.00,484.30;662.20,667.10;300.09,697.01;142.05,720.00;0.00,720.00" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+  </image>
+  <image id="13" name="T001_c03_014.jpg" width="1280" height="720">
+    <polygon label="drivable" source="manual" occluded="0" points="1.30,630.80;0.50,549.60;96.30,526.60;206.30,504.70;252.50,503.70;313.40,481.00;484.60,485.90;625.90,672.80;300.09,697.01;142.05,720.00;0.00,720.00" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+  </image>
+  <image id="14" name="T001_c03_015.jpg" width="1280" height="720">
+    <polygon label="drivable" source="manual" occluded="0" points="1.30,630.80;0.50,549.60;98.20,527.40;166.20,526.10;224.80,509.50;366.40,479.40;497.80,480.10;643.20,672.80;300.09,697.01;142.05,720.00;0.00,720.00" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+  </image>
+  <image id="15" name="T001_c03_016.jpg" width="1280" height="720">
+    <polygon label="drivable" source="manual" occluded="0" points="1.30,630.80;0.50,549.60;51.80,557.10;166.20,526.10;379.00,482.30;524.80,479.40;520.10,512.20;680.70,666.50;300.09,697.01;142.05,720.00;0.00,720.00" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+  </image>
+  <image id="16" name="T001_c03_017.jpg" width="1280" height="720">
+    <polygon label="drivable" source="manual" occluded="0" points="1.30,630.80;0.00,572.50;51.80,557.10;166.20,526.10;379.00,481.70;524.80,479.40;532.80,512.20;680.70,666.50;300.09,697.01;142.05,720.00;0.00,720.00" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+  </image>
+  <image id="17" name="T001_c03_018.jpg" width="1280" height="720">
+    <polygon label="drivable" source="manual" occluded="0" points="1.30,630.80;0.00,572.50;51.80,557.10;166.20,526.10;379.00,481.70;558.00,479.40;572.60,512.20;749.60,664.40;300.09,697.01;142.05,720.00;0.00,720.00" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+  </image>
+  <image id="18" name="T001_c03_019.jpg" width="1280" height="720">
+    <polygon label="drivable" source="manual" occluded="0" points="1.30,630.80;0.00,572.50;51.80,557.10;166.20,526.10;379.00,481.70;578.20,480.20;595.20,511.40;797.90,670.00;300.09,697.01;142.05,720.00;0.00,720.00" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+  </image>
+  <image id="19" name="T001_c03_020.jpg" width="1280" height="720">
+    <polygon label="drivable" source="manual" occluded="0" points="1.30,630.80;0.00,572.50;51.80,557.10;166.20,526.10;379.00,481.70;598.40,481.00;617.80,510.60;786.50,662.50;300.09,697.01;142.05,720.00;0.00,720.00" z_order="0">
+      <attribute name="area_type">direct</attribute>
+    </polygon>
+  </image>
+</annotations>
