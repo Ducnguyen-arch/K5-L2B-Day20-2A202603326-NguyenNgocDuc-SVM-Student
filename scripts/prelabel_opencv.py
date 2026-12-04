@@ -1,21 +1,8 @@
-"""Pre-label baseline bằng OpenCV cổ điển (không cần mạng, không cần trọng số model).
-
-Sinh XML CVAT for video 1.1 cho clip 10 s · 5 fps · 50 frame, lớp Road v2.0:
-- lane (polyline): Canny + mặt nạ màu trắng/vàng + HoughLinesP trong vùng ROI hình thang,
-  gom thành vạch trái (L1) và phải (R1) gần xe nhất, làm mượt theo thời gian;
-  style ước từ tỷ lệ phủ mặt nạ dọc vạch (thấp → dashed), color từ HSV dọc vạch.
-- traffic_light (rectangle): đốm đỏ/vàng/xanh rất sáng, bão hòa cao, xung quanh tối, nửa trên ảnh.
-- traffic_sign (rectangle): đốm đỏ/xanh dương/vàng có hình tròn, tam giác hoặc chữ nhật;
-  group suy từ màu + hình (tròn đỏ → prohibitory, tròn xanh → mandatory,
-  chữ nhật xanh → information, tam giác vàng → warning).
-Box được nối thành track bằng IoU / khoảng cách tâm; track ngắn hơn MIN_TRACK frame bị bỏ.
-
+"""
 Chạy (từ thư mục gốc repo):
     python3 scripts/prelabel_opencv.py data/clips/clip_nt01.mp4 \
         --team T001 --out submission/prelabel/T001_clip_nt01_model.xml
     thêm --overlay out/overlay để ghi ảnh từng frame có vẽ track (để review).
-
-Cần: opencv-python, numpy (chỉ cho script này; svmlab/ vẫn dùng thư viện chuẩn).
 """
 from __future__ import annotations
 
